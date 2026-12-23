@@ -1,0 +1,8 @@
+name: meeting_notes
+version: 0.1.0
+description: 把录音转写、聊天记录或手写要点整理成可执行的会议纪要：议题、结论、待办（负责人+截止时间）、分歧与待确认项分开写，不脑补没说过的话。
+trigger: 帮我整理会议纪要
+author: oaze-aigc
+license: MIT
+language: zh-CN
+category: office-automation
